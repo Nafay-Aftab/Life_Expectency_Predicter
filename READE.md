@@ -2,10 +2,12 @@
 
 ### AI-Powered Demographic Forecasting
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://streamlit.io)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lifeexpectencypredicter-k2anlbreteygdt2b9xks4g.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange?logo=tensorflow&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
+[**🔴 View Live Demo**](https://lifeexpectencypredicter-k2anlbreteygdt2b9xks4g.streamlit.app/)
 
 ## 📋 About The Project
 
@@ -29,3 +31,4 @@ The application is wrapped in a professional, responsive **Streamlit** interface
 * **ML Core:** TensorFlow, Keras
 * **Data Processing:** Pandas, NumPy, Scikit-Learn
 * **Model Persistence:** Joblib (for scalers/encoders), Keras native saving (for ANN)
+
